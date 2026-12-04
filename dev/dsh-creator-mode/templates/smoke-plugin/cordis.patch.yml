@@ -1,0 +1,5 @@
+# Disposable smoke-test bundle for dsh-creator-mode.
+# Installed with: dsh plugin --profile <scratch> add <this directory>
+- insert:
+    - id: creator-mode-smoke
+      name: '@local/creator-mode-smoke'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Creator mode smoke test",
+    "description": "Shows a small blue-dot badge at the bottom-right corner of every page. Disposable fixture for verifying the install and Web UI pipeline."
+  }
+}
